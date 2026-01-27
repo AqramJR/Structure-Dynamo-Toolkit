@@ -1,0 +1,10 @@
+# Revit backups
+*.00??.rvt
+*.00??.rfa
+*.slog
+*.backup
+
+# Dynamo backups
+*.0.dyn
+*.1.dyn
+backup/
